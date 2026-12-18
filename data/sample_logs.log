@@ -1,0 +1,112 @@
+2025-08-03T06:15:22Z|jsmith|192.168.1.105|Successful Login|Success
+2025-08-03T06:16:45Z|jsmith|192.168.1.105|File Access|Success|/etc/passwd
+2025-08-03T06:17:12Z|rjones|192.168.1.110|Successful Login|Success
+2025-08-03T06:20:30Z|jsmith|192.168.1.105|File Access|Success|/home/jsmith/documents/report.doc
+2025-08-03T06:25:18Z|admin|192.168.1.100|Successful Login|Success
+2025-08-03T06:28:44Z|admin|192.168.1.100|Privilege Escalation|Success|jsmith -> root
+2025-08-03T06:30:15Z|jsmith|192.168.1.105|File Access|Success|/var/log/syslog
+2025-08-03T06:35:22Z|mwilson|192.168.1.115|Failed Login|Failure|Invalid Password
+2025-08-03T06:36:01Z|mwilson|192.168.1.115|Failed Login|Failure|Invalid Password
+2025-08-03T06:40:50Z|rjones|192.168.1.110|File Access|Success|/home/rjones/data/sales.csv
+2025-08-03T06:42:33Z|jsmith|192.168.1.105|Logout|Success
+2025-08-03T06:43:15Z|admin|192.168.1.100|File Deleted|Success|/tmp/cache_old.tmp
+2025-08-03T07:05:44Z|mwilson|192.168.1.115|Failed Login|Failure|Invalid Password
+2025-08-03T07:06:22Z|mwilson|192.168.1.115|Failed Login|Failure|Invalid Password
+2025-08-03T07:07:10Z|mwilson|192.168.1.115|Failed Login|Failure|Invalid Password
+2025-08-03T07:08:02Z|mwilson|192.168.1.115|Account Locked|Failure|Too many failed attempts
+2025-08-03T07:10:30Z|kchen|192.168.1.120|Successful Login|Success
+2025-08-03T07:12:45Z|kchen|192.168.1.120|File Access|Success|/home/kchen/projects/code.py
+2025-08-03T07:15:18Z|rjones|192.168.1.110|Logout|Success
+2025-08-03T07:20:33Z|lbrown|203.45.67.89|Failed Login|Failure|Invalid Password
+2025-08-03T07:25:12Z|admin|192.168.1.100|Logout|Success
+2025-08-03T07:30:55Z|jsmith|192.168.1.105|Successful Login|Success
+2025-08-03T07:32:22Z|jsmith|192.168.1.105|File Access|Success|/home/jsmith/work/config.ini
+2025-08-03T07:35:44Z|kchen|192.168.1.120|File Access|Success|/var/www/html/index.html
+2025-08-03T07:40:18Z|srajput|192.168.1.125|Successful Login|Success
+2025-08-03T07:42:30Z|lbrown|203.45.67.89|Failed Login|Failure|Invalid Password
+2025-08-03T07:43:15Z|lbrown|203.45.67.89|Failed Login|Failure|Invalid Password
+2025-08-03T07:45:22Z|srajput|192.168.1.125|File Access|Success|/home/srajput/finance/budget.xlsx
+2025-08-03T07:50:10Z|kchen|192.168.1.120|Logout|Success
+2025-08-03T08:05:33Z|admin|192.168.1.100|Successful Login|Success
+2025-08-03T08:08:22Z|admin|192.168.1.100|New User Created|Success|tmartin
+2025-08-03T08:10:45Z|jsmith|192.168.1.105|File Access|Success|/etc/shadow
+2025-08-03T08:12:18Z|srajput|192.168.1.125|Privilege Escalation|Success|srajput -> admin
+2025-08-03T08:15:30Z|jsmith|192.168.1.105|File Deleted|Success|/home/jsmith/trash/old_backup.zip
+2025-08-03T08:20:12Z|admin|192.168.1.100|Logout|Success
+2025-08-03T08:22:44Z|rjones|192.168.1.110|Successful Login|Success
+2025-08-03T08:25:15Z|tmartin|192.168.1.130|Successful Login|Success
+2025-08-03T08:27:30Z|tmartin|192.168.1.130|File Access|Success|/home/tmartin/welcome.txt
+2025-08-03T08:30:22Z|lbrown|203.45.67.89|Failed Login|Failure|Invalid Password
+2025-08-03T08:31:05Z|lbrown|203.45.67.89|Account Locked|Failure|Too many failed attempts
+2025-08-03T08:35:50Z|rjones|192.168.1.110|File Access|Success|/home/rjones/reports/q2_summary.doc
+2025-08-03T08:40:18Z|srajput|192.168.1.125|File Access|Success|/var/log/audit.log
+2025-08-03T08:45:33Z|jsmith|192.168.1.105|File Access|Success|/home/jsmith/archive/archive_2024.tar
+2025-08-03T08:50:22Z|kchen|192.168.1.120|Successful Login|Success
+2025-08-03T08:52:10Z|tmartin|192.168.1.130|File Access|Success|/home/tmartin/datasets/data.json
+2025-08-03T08:55:45Z|kchen|192.168.1.120|File Access|Success|/opt/app/config/settings.conf
+2025-08-03T09:00:30Z|admin|192.168.1.100|Successful Login|Success
+2025-08-03T09:02:15Z|admin|192.168.1.100|File Access|Success|/root/.ssh/authorized_keys
+2025-08-03T09:05:22Z|rjones|192.168.1.110|Logout|Success
+2025-08-03T09:10:18Z|lbrown|203.45.67.89|Failed Login|Failure|Account Locked
+2025-08-03T09:15:44Z|srajput|192.168.1.125|Logout|Success
+2025-08-03T09:20:33Z|jsmith|192.168.1.105|Logout|Success
+2025-08-03T09:25:12Z|mwilson|192.168.1.115|Failed Login|Failure|Account Locked
+2025-08-03T09:30:50Z|tmartin|192.168.1.130|File Access|Success|/home/tmartin/notes/meeting_notes.txt
+2025-08-03T09:35:22Z|kchen|192.168.1.120|File Deleted|Success|/home/kchen/temp/session.log
+2025-08-03T09:40:15Z|admin|192.168.1.100|Privilege Escalation|Success|admin -> root
+2025-08-03T09:42:30Z|admin|192.168.1.100|File Access|Success|/var/log/secure
+2025-08-03T09:45:18Z|rjones|192.168.1.110|Successful Login|Success
+2025-08-03T09:48:22Z|tmartin|192.168.1.130|Logout|Success
+2025-08-03T09:50:44Z|kchen|192.168.1.120|Logout|Success
+2025-08-03T10:05:30Z|jsmith|192.168.1.105|Successful Login|Success
+2025-08-03T10:08:15Z|srajput|192.168.1.125|Successful Login|Success
+2025-08-03T10:10:22Z|jsmith|192.168.1.105|File Access|Success|/home/jsmith/backup/db_backup.sql
+2025-08-03T10:12:50Z|rjones|192.168.1.110|File Access|Success|/var/www/html/scripts/login.php
+2025-08-03T10:15:33Z|admin|192.168.1.100|Logout|Success
+2025-08-03T10:20:18Z|srajput|192.168.1.125|File Access|Success|/home/srajput/sensitive/payroll.xlsx
+2025-08-03T10:25:44Z|jsmith|192.168.1.105|File Access|Success|/etc/group
+2025-08-03T10:30:12Z|kchen|192.168.1.120|Successful Login|Success
+2025-08-03T10:32:22Z|kchen|192.168.1.120|Privilege Escalation|Success|kchen -> sudo
+2025-08-03T10:35:15Z|srajput|192.168.1.125|Logout|Success
+2025-08-03T10:40:30Z|rjones|192.168.1.110|File Deleted|Success|/home/rjones/temp/download.tmp
+2025-08-03T10:45:22Z|jsmith|192.168.1.105|File Access|Success|/var/cache/application/user_data.db
+2025-08-03T10:50:18Z|tmartin|192.168.1.130|Successful Login|Success
+2025-08-03T10:52:33Z|kchen|192.168.1.120|File Access|Success|/opt/service/logs/activity.log
+2025-08-03T10:55:44Z|tmartin|192.168.1.130|File Access|Success|/home/tmartin/public/readme.md
+2025-08-03T11:00:15Z|admin|192.168.1.100|Successful Login|Success
+2025-08-03T11:02:22Z|admin|192.168.1.100|File Access|Success|/root/scripts/maintenance.sh
+2025-08-03T11:05:30Z|rjones|192.168.1.110|Logout|Success
+2025-08-03T11:10:18Z|jsmith|192.168.1.105|Logout|Success
+2025-08-03T11:15:44Z|lbrown|203.45.67.89|Failed Login|Failure|Account Locked
+2025-08-03T11:20:33Z|srajput|192.168.1.125|Successful Login|Success
+2025-08-03T11:22:50Z|mwilson|192.168.1.115|Failed Login|Failure|Account Locked
+2025-08-03T11:25:12Z|srajput|192.168.1.125|File Access|Success|/home/srajput/archive/2025_records.tar.gz
+2025-08-03T11:30:22Z|tmartin|192.168.1.130|Logout|Success
+2025-08-03T11:35:15Z|kchen|192.168.1.120|Logout|Success
+2025-08-03T11:40:30Z|admin|192.168.1.100|New User Created|Success|pwalker
+2025-08-03T11:42:44Z|admin|192.168.1.100|Logout|Success
+2025-08-03T11:45:18Z|rjones|192.168.1.110|Successful Login|Success
+2025-08-03T11:48:22Z|pwalker|192.168.1.135|Successful Login|Success
+2025-08-03T11:50:30Z|pwalker|192.168.1.135|File Access|Success|/home/pwalker/onboarding/guide.pdf
+2025-08-03T11:55:15Z|srajput|192.168.1.125|Logout|Success
+2025-08-03T12:00:22Z|jsmith|192.168.1.105|Successful Login|Success
+2025-08-03T12:02:44Z|jsmith|192.168.1.105|File Deleted|Success|/home/jsmith/quarantine/malware_sample.exe
+2025-08-03T12:05:33Z|rjones|192.168.1.110|File Access|Success|/var/www/uploads/user_files.zip
+2025-08-03T12:10:18Z|pwalker|192.168.1.135|Logout|Success
+2025-08-03T12:15:22Z|kchen|192.168.1.120|Successful Login|Success
+2025-08-03T12:20:30Z|kchen|192.168.1.120|File Access|Success|/home/kchen/projects/database.sql
+2025-08-03T12:25:15Z|admin|192.168.1.100|Successful Login|Success
+2025-08-03T12:27:44Z|admin|192.168.1.100|Privilege Escalation|Success|admin -> root
+2025-08-03T12:30:22Z|rjones|192.168.1.110|Logout|Success
+2025-08-03T12:35:18Z|jsmith|192.168.1.105|Logout|Success
+2025-08-03T12:40:33Z|srajput|192.168.1.125|Successful Login|Success
+2025-08-03T12:42:50Z|lbrown|203.45.67.89|Failed Login|Failure|Account Locked
+2025-08-03T12:45:22Z|srajput|192.168.1.125|File Access|Success|/home/srajput/work/reports/monthly_summary.xlsx
+2025-08-03T12:50:15Z|kchen|192.168.1.120|Logout|Success
+2025-08-03T12:55:30Z|admin|192.168.1.100|File Access|Success|/var/log/secure
+2025-08-03T13:00:44Z|tmartin|192.168.1.130|Successful Login|Success
+2025-08-03T13:02:18Z|tmartin|192.168.1.130|File Access|Success|/home/tmartin/department/statistics.csv
+2025-08-03T13:05:22Z|pwalker|192.168.1.135|Successful Login|Success
+2025-08-03T13:10:30Z|pwalker|192.168.1.135|File Access|Success|/home/pwalker/training/materials.pdf
+2025-08-03T13:15:15Z|srajput|192.168.1.125|Logout|Success
+2025-08-03T06:42:33Z|jsmith|192.168.1.105|Logout|Success
